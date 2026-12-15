@@ -1,22 +1,44 @@
-# Deckloud for Mac with Homebrew
+# Homebrew tap for Deckloud apps
 
-Install [Deckloud](https://deckloud.com), the Nextcloud Deck app, on your Mac with one command:
+Install the three native Deckloud apps for Nextcloud on your Mac with Homebrew:
+
+| App | What it is | Install command | Website |
+| --- | --- | --- | --- |
+| **Deckloud** | Nextcloud Deck kanban boards | `brew install --cask hweihwang/nextcloud-deck/deck-desktop` | [deckloud.com](https://deckloud.com) |
+| **Deckloud Calendar** | Nextcloud Calendar, Tasks, and CalDAV | `brew install --cask hweihwang/nextcloud-deck/deckloud-calendar` | [deckloud.com/calendar/](https://deckloud.com/calendar/) |
+| **Deckloud Notes** | Offline-first Nextcloud Notes (Markdown) | `brew install --cask hweihwang/nextcloud-deck/deckloud-notes` | [deckloud.com/notes/](https://deckloud.com/notes/) |
+
+Or tap once and install any app by name:
 
 ```sh
-brew install --cask hweihwang/nextcloud-deck/deck-desktop
+brew tap hweihwang/nextcloud-deck
+brew install --cask deck-desktop
+brew install --cask deckloud-calendar
+brew install --cask deckloud-notes
 ```
 
-Deckloud needs macOS 14 or later on an Apple Silicon Mac. The app is signed and notarized by Apple and updates itself, so you don't need to run `brew upgrade` for it.
+## Requirements and updates
 
-To remove it:
+- All three apps require **macOS 14 or later on Apple Silicon** (Intel Macs are not supported).
+- Every app is signed and notarized by Apple and updates itself automatically, so you do not need to run `brew upgrade` for them.
+- All three connect directly to your own Nextcloud (or CalDAV) server with no Deckloud relay in between.
+
+## Uninstall
 
 ```sh
 brew uninstall --cask deck-desktop
+brew uninstall --cask deckloud-calendar
+brew uninstall --cask deckloud-notes
 ```
 
-Add `--zap` to also delete Deckloud's local data on this Mac. Your boards stay on your Nextcloud server.
+Add `--zap` to also remove local app data on this Mac. Your boards, calendars, tasks, and notes stay on your server.
 
-## More
+*Note: The older `nextcloud-deck` cask is deprecated and replaced by `deck-desktop`.*
 
-- Downloads for iPhone, iPad, Windows, and Linux: [Deckloud releases](https://github.com/hweihwang/nextcloud-deck-desktop-releases#download)
-- Bugs, questions, and ideas: [Deckloud issues](https://github.com/hweihwang/nextcloud-deck-desktop-releases/issues/new/choose)
+## Other platforms and support
+
+- **Deckloud (Deck):** [iPhone, iPad, Android, Windows, Linux & issues](https://github.com/hweihwang/nextcloud-deck-desktop-releases)
+- **Deckloud Calendar:** [Windows, Linux (Flatpak & installers) & issues](https://github.com/hweihwang/deckloud-calendar-releases)
+- **Deckloud Notes:** [Mac DMG & issues](https://github.com/hweihwang/deckloud-notes-releases)
+
+Deckloud is an independent personal project by Hoang Pham and is not affiliated with Nextcloud GmbH.
