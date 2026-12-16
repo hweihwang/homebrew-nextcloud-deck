@@ -1,6 +1,6 @@
 cask "deckloud-notes" do
-  version "0.0.1"
-  sha256 "4d39582ea0459a09785e14f22119d0e33e8584df46ebcabc62fbd2acde74a657"
+  version "0.0.2"
+  sha256 "408564bf36ac351a57a10059e324179d6a816070bd5df07ca5c5e4c5e3e3909f"
 
   url "https://github.com/hweihwang/deckloud-notes-releases/releases/download/v#{version}/macos-arm64-DeckloudNotes.dmg"
   name "Deckloud Notes"
