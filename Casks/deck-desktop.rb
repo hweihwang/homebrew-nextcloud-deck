@@ -1,6 +1,6 @@
 cask "deck-desktop" do
-  version "0.9.52"
-  sha256 "d6d90530c18a2692335aba3762bb6c95c239f0d9acd707eef7bdb5cdb23fd9ec"
+  version "0.10.0"
+  sha256 "e5b00ca07f3293d55d9d1d5b9f7bc43ee8df246fb0994752ca6c5b6ffb850142"
 
   url "https://github.com/hweihwang/nextcloud-deck-desktop-releases/releases/download/v#{version}/stable-macos-arm64-Deckloud.dmg"
   name "Deckloud"
