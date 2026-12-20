@@ -1,13 +1,12 @@
 cask "deckloud-calendar" do
-  version "0.2.2"
-  sha256 "bac5db8e6832a1dadc55fa6d3d8bcd6f20ee772617e638ba243e0b9fd8816de5"
+  version "0.2.3"
+  sha256 "67300f7158ed9f456f0f54ed707704aa01f97d4511a0fd45b88d287b83ba7ffb"
 
   url "https://github.com/hweihwang/deckloud-calendar-releases/releases/download/v#{version}/macos-arm64-DeckloudCalendar.dmg"
   name "Deckloud Calendar"
   desc "Calendar and tasks for Nextcloud and CalDAV"
   homepage "https://deckloud.com/calendar/"
 
-  auto_updates true
   depends_on arch: :arm64
   depends_on :macos
 
