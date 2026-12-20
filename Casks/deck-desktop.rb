@@ -1,13 +1,12 @@
 cask "deck-desktop" do
-  version "0.10.2"
-  sha256 "5e467eb0b3ad72c040c30a1f28534c9c63fd123e882e6938b5ac458c0111e9c4"
+  version "0.10.3"
+  sha256 "33cb51cea9e38cf7cfc512d95af2b4615ca4c7e3ec2c2c4302feb8eb43ac66c8"
 
   url "https://github.com/hweihwang/nextcloud-deck-desktop-releases/releases/download/v#{version}/stable-macos-arm64-Deckloud.dmg"
   name "Deckloud"
   desc "Desktop client for Nextcloud Deck kanban boards"
   homepage "https://deckloud.com/"
 
-  auto_updates true
   depends_on arch: :arm64
   depends_on :macos
 
