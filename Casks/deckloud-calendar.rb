@@ -1,10 +1,10 @@
 cask "deckloud-calendar" do
-  version "0.2.5"
-  sha256 "148a91a623540a1c30de96be8a2580ea292c85d1b948265b44008fb0ad6fedc0"
+  version "0.3.1"
+  sha256 "c9372171ad0b8f97b8c0a9693ae40d983a256261fb1b68293a268086f711ff06"
 
   url "https://github.com/hweihwang/deckloud-calendar-releases/releases/download/v#{version}/macos-arm64-DeckloudCalendar.dmg"
   name "Deckloud Calendar"
-  desc "Calendar and tasks for Nextcloud and CalDAV"
+  desc "Nextcloud and CalDAV calendars, tasks, and dated Deck cards, works offline"
   homepage "https://deckloud.com/calendar/"
 
   depends_on arch: :arm64
