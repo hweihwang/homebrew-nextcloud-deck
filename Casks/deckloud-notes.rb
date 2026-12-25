@@ -1,10 +1,10 @@
 cask "deckloud-notes" do
-  version "0.1.7"
-  sha256 "ca6aea6856e6e8d123241be74258b8d5e4e481289ce74665f57e056ea82ef2c8"
+  version "0.2.1"
+  sha256 "a0ac439e628300d1f084dfc1455ad95fabf16c5950feed463cd792d2ce94d948"
 
   url "https://github.com/hweihwang/deckloud-notes-releases/releases/download/v#{version}/macos-arm64-DeckloudNotes.dmg"
   name "Deckloud Notes"
-  desc "Offline-first Markdown notes for Nextcloud Notes"
+  desc "Nextcloud Notes, works offline"
   homepage "https://deckloud.com/notes/"
 
   depends_on arch: :arm64
