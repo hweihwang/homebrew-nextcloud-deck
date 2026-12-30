@@ -4,7 +4,7 @@ cask "deckloud-calendar" do
 
   url "https://github.com/hweihwang/deckloud-calendar-releases/releases/download/v#{version}/macos-arm64-DeckloudCalendar.dmg"
   name "Deckloud Calendar"
-  desc "Nextcloud and CalDAV calendars, tasks, and dated Deck cards, works offline"
+  desc "Desktop app for Google Calendar, Nextcloud, and CalDAV that works offline"
   homepage "https://deckloud.com/calendar/"
 
   depends_on arch: :arm64
