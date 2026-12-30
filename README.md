@@ -1,11 +1,11 @@
 # Homebrew tap for Deckloud apps
 
-Install the three native Deckloud apps for Nextcloud on your Mac with Homebrew:
+Deckloud and Deckloud Notes work with Nextcloud; Deckloud Calendar works with Google Calendar, Nextcloud, and other CalDAV servers. Install all three on your Mac with Homebrew:
 
 | App | What it is | Install command | Website |
 | --- | --- | --- | --- |
 | **Deckloud** | Nextcloud Deck kanban boards | `brew install --cask hweihwang/nextcloud-deck/deck-desktop` | [deckloud.com](https://deckloud.com) |
-| **Deckloud Calendar** | Nextcloud Calendar, Tasks, and CalDAV | `brew install --cask hweihwang/nextcloud-deck/deckloud-calendar` | [deckloud.com/calendar/](https://deckloud.com/calendar/) |
+| **Deckloud Calendar** | Desktop app for Google Calendar, Nextcloud, and CalDAV | `brew install --cask hweihwang/nextcloud-deck/deckloud-calendar` | [deckloud.com/calendar/](https://deckloud.com/calendar/) |
 | **Deckloud Notes** | Offline-first Nextcloud Notes (Markdown) | `brew install --cask hweihwang/nextcloud-deck/deckloud-notes` | [deckloud.com/notes/](https://deckloud.com/notes/) |
 
 Or tap once and install any app by name:
@@ -21,7 +21,7 @@ brew install --cask deckloud-notes
 
 - All three apps require **macOS 14 or later on Apple Silicon** (Intel Macs are not supported).
 - Every app is signed and notarized by Apple and updates itself automatically, so you do not need to run `brew upgrade` for them.
-- All three connect directly to your own Nextcloud (or CalDAV) server with no Deckloud relay in between.
+- All three connect directly to your own Nextcloud server, and Deckloud Calendar connects directly to Google Calendar and other CalDAV servers, with no Deckloud relay in between.
 
 ## Uninstall
 
@@ -41,4 +41,4 @@ Add `--zap` to also remove local app data on this Mac. Your boards, calendars, t
 - **Deckloud Calendar:** [Windows, Linux (Flatpak & installers) & issues](https://github.com/hweihwang/deckloud-calendar-releases)
 - **Deckloud Notes:** [Mac DMG & issues](https://github.com/hweihwang/deckloud-notes-releases)
 
-Deckloud is an independent personal project by Hoang Pham and is not affiliated with Nextcloud GmbH.
+Deckloud is an independent personal project by Hoang Pham and is not affiliated with Google or Nextcloud GmbH.
