@@ -1,6 +1,6 @@
 cask "deckloud-calendar" do
-  version "0.5.1"
-  sha256 "06ffbb0688c42be05e8e625eb0b45efbf8abe38d708b1d743534d62f6813d9d6"
+  version "0.5.2"
+  sha256 "205c5dc4146ecff3bd3b84483fdc58aee6d1d0878be748d9b8eb3f5e97dbe9ee"
 
   url "https://github.com/hweihwang/deckloud-calendar-releases/releases/download/v#{version}/macos-arm64-DeckloudCalendar.dmg"
   name "Deckloud Calendar"
